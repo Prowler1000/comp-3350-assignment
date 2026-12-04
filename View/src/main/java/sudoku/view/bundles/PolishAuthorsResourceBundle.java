@@ -10,6 +10,7 @@ public class PolishAuthorsResourceBundle extends ListResourceBundle {
                 { "university", "Politechnika Łódzka" },
                 { "247026", "Oskar Kacprzak" },
                 { "247027", "Wojciech Kapica" },
+                { "7866759", "Braeden Clarke"}, // Just using my student number for the key because why not, y'know?
         };
 
     }
