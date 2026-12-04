@@ -15,7 +15,7 @@ import java.util.stream.Stream;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class SudokuBaseContainerSupersTests {
+public class SudokuBaseContainerSubsTests {
 
     /**
      * Test {@link sudoku.model.models.SudokuRow}, {@link sudoku.model.models.SudokuColumn},
