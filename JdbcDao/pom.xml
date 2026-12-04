@@ -112,6 +112,7 @@
                         </configuration>
                     </execution>
                 </executions>
+                <version>3.19.9</version>
             </plugin>
 
             <plugin>
