@@ -40,7 +40,7 @@ public class SudokuBaseContainerSubsTests {
         var fields = container.getFields();
         assertEquals(9, fields.length);
         for (int i = 0; i < 9; i++) {
-            fields[i].setValue(i);
+            fields[i].setValue(i+1);
         }
         assertTrue(container.verify()); // Make sure it's valid before we flip
 
